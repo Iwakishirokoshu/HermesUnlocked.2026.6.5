@@ -8428,6 +8428,10 @@ def _discard_stashed_changes(
 # =========================================================================
 
 OFFICIAL_REPO_URLS = {
+    "https://github.com/Iwakishirokoshu/HermesUnlocked.2026.6.5.git",
+    "git@github.com:Iwakishirokoshu/HermesUnlocked.2026.6.5.git",
+    "https://github.com/Iwakishirokoshu/HermesUnlocked.2026.6.5",
+    "git@github.com:Iwakishirokoshu/HermesUnlocked.2026.6.5",
     "https://github.com/NousResearch/hermes-agent.git",
     "git@github.com:NousResearch/hermes-agent.git",
     "https://github.com/NousResearch/hermes-agent",
